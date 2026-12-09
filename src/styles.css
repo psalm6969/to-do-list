@@ -56,7 +56,10 @@ progress::-moz-progress-bar { background: var(--accent); border-radius: var(--ra
 .composer-icon, .empty-mark { color: var(--accent-ink); }
 .composer-input { width: 100%; min-height: 44px; border: 0; background: var(--transparent); }
 .composer-input::placeholder { color: var(--muted); }
-.composer-input:focus-visible { outline-offset: 0; border-radius: var(--radius-control); }
+.composer-input:focus-visible, .edit-field:focus-visible {
+  outline: 1px solid var(--transparent);
+  outline-offset: -1px;
+}
 .primary {
   min-height: 44px;
   padding-inline: 16px;
@@ -115,6 +118,7 @@ progress::-moz-progress-bar { background: var(--accent); border-radius: var(--ra
 .delete-button:hover { color: var(--danger); }
 .edit-form { display: grid; grid-template-columns: minmax(0, 1fr) auto auto; align-items: center; gap: 4px; grid-column: 2 / -1; }
 .edit-field { min-height: 44px; min-width: 0; padding-inline: 8px; border: 1px solid var(--control-rule); border-radius: var(--radius-control); background: var(--surface); }
+.edit-field:focus { border-color: var(--focus); }
 .edit-field[aria-invalid="true"] { border-color: var(--danger); }
 .edit-error { grid-column: 1 / -1; color: var(--danger); font-size: 14px; }
 .save-edit { color: var(--accent-ink); }
