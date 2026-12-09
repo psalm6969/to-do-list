@@ -1,10 +1,10 @@
-# Daylist
+# To-Do List
 
 Личный список задач на русском языке. Задачи и оформление сохраняются в браузере. Регистрация для работы со списком не нужна.
 
-[Открыть Daylist](https://daylist-six.vercel.app)
+[Открыть To-Do List](https://daylist-six.vercel.app)
 
-![Daylist на экране 1440×900](docs/daylist-desktop.png)
+![To-Do List на экране 1440×900](docs/daylist-desktop.png)
 
 [Планшет 768×1024](docs/daylist-tablet.png) · [Телефон 390×844, тёмная тема](docs/daylist-mobile.png)
 
