@@ -143,7 +143,7 @@ export function App({ initialTheme }: { initialTheme: Theme }) {
     <>
       <header className="topbar">
         <div className="shell topbar-inner flex items-center justify-between">
-          <div className="brand flex items-center"><span className="brand-mark"><ListChecks size={21} strokeWidth={2.25} /></span>To-Do List</div>
+          <div className="brand flex items-center"><span className="brand-mark"><ListChecks size={21} strokeWidth={2.25} /></span>Список задач</div>
           <button className="theme-button icon-button" type="button" onClick={changeTheme}
             aria-label={theme === 'light' ? 'Включить тёмную тему' : 'Включить светлую тему'}>
             {theme === 'light' ? <Moon size={20} /> : <Sun size={21} />}
