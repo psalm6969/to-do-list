@@ -1,0 +1,51 @@
+/* Hallmark · shared Daylist tokens · Cobalt adapted to Golos Text for Cyrillic */
+/* Hallmark · pre-emit critique: preserve one signal colour across both themes and keep secondary text readable. */
+:root {
+  color-scheme: light;
+  --paper: #f4f6fa;
+  --surface: #fff;
+  --subtle: #f8faff;
+  --subtle-strong: #eaf0fb;
+  --ink: #17243b;
+  --muted: #54637d;
+  --rule: #dbe2ee;
+  --control-rule: #a5b1c5;
+  --check-rule: #7787a2;
+  --track: #dce4f4;
+  --accent: #2549c6;
+  --accent-hover: #1c38a5;
+  --accent-ink: #2345b1;
+  --accent-wash: #ebf0ff;
+  --on-accent: #fff;
+  --focus: #294dc2;
+  --danger: #a62b42;
+  --transparent: transparent;
+  --shadow: 0 8px 28px #17243b24;
+  --font-body: "Golos Text Variable", system-ui, sans-serif;
+  --radius-panel: 12px;
+  --radius-control: 7px;
+  --radius-check: 5px;
+  --radius-pipe: 99px;
+  --dur-micro: 120ms;
+}
+:root[data-theme="dark"] {
+  color-scheme: dark;
+  --paper: #121824;
+  --surface: #191f2d;
+  --subtle: #1d2637;
+  --subtle-strong: #293650;
+  --ink: #edf2ff;
+  --muted: #aab8d3;
+  --rule: #344157;
+  --control-rule: #667895;
+  --check-rule: #8999b9;
+  --track: #33425e;
+  --accent: #a0b5ff;
+  --accent-hover: #c0ceff;
+  --accent-ink: #b4c4ff;
+  --accent-wash: #293659;
+  --on-accent: #101b3d;
+  --focus: #aabfff;
+  --danger: #ffa5b0;
+  --shadow: 0 8px 28px #0008;
+}
